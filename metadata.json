@@ -1,0 +1,6 @@
+{
+  "name": "ShopNest",
+  "description": "Full-stack ShopNest e-commerce storefront with persistent inventory, coupon validation, 5-step checkout, order tracking, customer accounts, reviews, and an admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
